@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Your CSS-file should be here -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome CDN -->
+    <script src="https://kit.fontawesome.com/1cccc83caa.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Title of the page -->
+        <h2>Modern TO-DO List using JavaScript</h2>
+        <!-- The main body-part of the TO-DO List -->
+        <div class="todo-block">
+            <!-- Error text -->
+            <h3 class="text-error disable">The field is empty!</h3>
+            <!-- Input block where the user should type his/her task -->
+            <div class="input-block">
+                <input type="text" id="input-task" placeholder="Create your task">
+                <button class="create-button"><span>+</span></button>
+            </div>
+            <!-- Pop-up text that will apper when there are no active task -->
+            <div class="text-block enable">
+                    <h2>There are no tasks!</h2>
+                </div>
+            <div class="todo-result disable">
+                <!-- <div class="task-block">
+                    <h3 class="task-name">Hello</h3>
+                    <div class="task-button">
+                        <button class="edit-button">E</button>
+                        <button class="delete-button">D</button>
+                    </div>
+                </div>
+                <div class="task-block">
+                    <h3 class="task-name">Hello</h3>
+                    <div class="task-button">
+                        <button class="edit-button">E</button>
+                        <button class="delete-button">D</button>
+                    </div>
+                </div>
+                <div class="task-block">
+                    <h3 class="task-name">Hello</h3>
+                    <div class="task-button">
+                        <button class="edit-button">E</button>
+                        <button class="delete-button">D</button>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+        <!-- The main body-part of the pop-up winodw "Edit Task"-->
+        <div class="edit-block disable">
+            <!-- The title of the window -->
+            <h2>Edit Task</h2>
+            <input type="text" id="edit-input" placeholder="Type a new text to your task">
+            <div class="edit-button">
+                <button class="cancel-button">Cancel</button>
+                <button class="save-button">Save</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Your JS-file should be here -->
+    <script src="index.js"></script>
+</body>
+</html>

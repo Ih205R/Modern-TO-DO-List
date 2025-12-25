@@ -1,0 +1,230 @@
+/* The Anton Font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+body {
+    background: linear-gradient(to right, #0097b2, #7ed957);
+    font-family: 'Anton', sans-serif;
+}
+
+.wrapper h2 {
+    font-size: 45px;
+    color: #fff;
+    text-align: center;
+    font-weight: normal;
+}
+
+.wrapper .todo-block {
+    position: absolute;
+    padding: 20px;
+    width: 300px;
+    height: 500px;
+    top: 15%;
+    left: 40%;
+    background: #fff;
+    color: #000;
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+.wrapper .edit-block {
+    position: absolute;
+    width: 350px;
+    height: 300px;
+    padding: 5px;
+    left: 40%;
+    border-radius: 15px;
+    top: 25%;
+    text-align: center;
+    background: #fff;
+    box-shadow: 1px 5px 8px 6px #000000;
+}
+
+.wrapper .edit-block h2 {
+    color: #000;
+}
+
+.wrapper .edit-block.disable {
+    display: none;
+}
+
+.wrapper .edit-block input {
+    padding: 10px;
+    background: none;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.wrapper .edit-block input[type=text]:focus {
+    outline: none;
+}
+
+.wrapper .edit-block .edit-button {
+    margin-top: 30px;
+}
+
+.wrapper .edit-block .edit-button .cancel-button {
+    width: 70px;
+    height: 30px;
+    background: rgb(255, 94, 94);
+    border: none;
+    font-size: 15px;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.wrapper .edit-block .edit-button .cancel-button:hover {
+    background: rgb(209, 46, 46);
+}
+
+.wrapper .edit-block .edit-button .save-button {
+    width: 70px;
+    height: 30px;
+    background: rgb(104, 104, 255);
+    border: none;
+    font-size: 15px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-left: 15px;
+}
+
+.wrapper .edit-block .edit-button .save-button:hover {
+    background: rgb(67, 67, 211);
+}
+
+.wrapper .edit-block h2 {
+    font-size: 35px;
+}
+
+.wrapper .todo-block .text-error {
+    color: red;
+    font-weight: normal;
+}
+
+.wrapper .todo-block .text-error.disable {
+    display: none;
+    font-weight: normal;
+}
+
+.wrapper .todo-block .text-error.enable {
+    color: red;
+    font-weight: normal;
+}
+
+.wrapper .todo-block .input-block {
+    display: flex;
+    border: 1px solid #000;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.wrapper .todo-block .input-block input {
+    width: 200px;
+    height: 30px;
+    background: none;
+    border-width: 0px;
+    font-size: 15px;
+}
+
+.wrapper .todo-block .input-block input[type=text]:focus {
+    outline: none;
+}
+
+.wrapper .todo-block .input-block button {
+    position: relative;
+    left: 18%;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgb(102, 102, 255);
+    border: none;
+    text-align: center;
+    font-size: 25px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.wrapper .todo-block .input-block button:hover {
+    background: rgb(69, 69, 255);
+}
+
+.wrapper .todo-block .input-block button span {
+    position: relative;
+    top: -3px;
+}
+
+.wrapper .todo-block .todo-result.enable {
+    margin-top: 10px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border: 1px solid #000;
+    border-radius: 20px;
+}
+
+.wrapper .todo-block .todo-result.disbale {
+    display: none;
+}
+
+.wrapper .todo-block .text-block {
+    text-align: center;
+}
+
+.wrapper .todo-block .text-block h2 {
+    color: #000;
+}
+
+.wrapper .todo-block .text-block.enable {
+    color: #000;
+    text-align: center;
+}
+
+.wrapper .todo-block .text-block.disable {
+    display: none;
+}
+
+.wrapper .todo-block .todo-result .task-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d0d0d0;
+}
+
+.wrapper .todo-block .todo-result .task-block .task-name {
+    color: red;
+    font-weight: normal;
+}
+
+.wrapper .todo-block .todo-result .task-block .task-button {
+
+}
+
+.wrapper .todo-block .todo-result .task-block .task-button .edit-button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 0px;
+    background: rgb(127, 150, 255);
+    cursor: pointer;
+}
+
+.wrapper .todo-block .todo-result .task-block .task-button .edit-button:hover {
+    background: rgb(82, 114, 255);
+}
+
+.wrapper .todo-block .todo-result .task-block .task-button .delete-button {
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+    border-radius: 50%;
+    border: 0px;
+    background: rgb(255, 122, 122);
+    cursor: pointer;
+}
+
+.wrapper .todo-block .todo-result .task-block .task-button .delete-button:hover {
+    background: rgb(255, 84, 84);
+}
